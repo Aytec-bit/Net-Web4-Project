@@ -1,0 +1,158 @@
+.event-detail-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.event-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.event-image-large {
+  height: 400px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.event-image-large img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.event-placeholder-large {
+  font-size: 8rem;
+}
+
+.event-main-info h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--dark);
+}
+
+.event-category-large {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.event-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--light);
+  border-radius: 8px;
+}
+
+.detail-item .icon {
+  font-size: 1.5rem;
+}
+
+.detail-item strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--dark);
+}
+
+.detail-item p {
+  color: var(--gray);
+  margin: 0;
+}
+
+.detail-item .secondary {
+  font-size: 0.9rem;
+}
+
+.event-description {
+  line-height: 1.8;
+  color: var(--gray);
+  margin-bottom: 2rem;
+}
+
+.btn-reserve-large {
+  width: 100%;
+  background-color: var(--primary-color);
+  color: white;
+  padding: 1.25rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.btn-reserve-large:hover {
+  background-color: var(--secondary-color);
+}
+
+.seat-zones {
+  margin-top: 3rem;
+}
+
+.seat-zones h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.zones-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.zone-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.zone-color {
+  height: 60px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.zone-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.zone-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.zone-availability {
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .event-header {
+    grid-template-columns: 1fr;
+  }
+
+  .event-image-large {
+    height: 300px;
+  }
+}

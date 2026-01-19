@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "emU+N9Lg+34=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ayoub\\Documents\\GithubRecoverycode\\Net-Web4-Project\\MisterTicket.Application\\MisterTicket.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ayoub\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
+    "C:\\Users\\ayoub\\.nuget\\packages\\fluentvalidation\\11.9.0\\fluentvalidation.11.9.0.nupkg.sha512",
+    "C:\\Users\\ayoub\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",
+    "C:\\Users\\ayoub\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

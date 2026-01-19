@@ -1,0 +1,147 @@
+.payment-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.payment-container {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.payment-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.payment-header h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.timer {
+  display: inline-block;
+  background-color: var(--warning-color);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 20px;
+  font-size: 1.1rem;
+}
+
+.payment-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.reservation-info h2,
+.payment-form-container h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--dark);
+}
+
+.info-card {
+  background: var(--light);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.info-card p {
+  margin-bottom: 0.75rem;
+  color: var(--gray);
+}
+
+.info-card strong {
+  color: var(--dark);
+}
+
+.seats-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.seat-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: var(--light);
+  border-radius: 8px;
+}
+
+.total-amount {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  border-radius: 12px;
+  font-size: 1.2rem;
+}
+
+.amount {
+  font-size: 2rem;
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.qr-info,
+.bank-info {
+  padding: 2rem;
+  background: var(--light);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.qr-placeholder {
+  width: 200px;
+  height: 200px;
+  margin: 2rem auto;
+  background: white;
+  border: 2px dashed var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.bank-info p {
+  margin-bottom: 1rem;
+  color: var(--gray);
+}
+
+.btn-pay {
+  width: 100%;
+  background-color: var(--success-color);
+  color: white;
+  padding: 1.25rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.btn-pay:hover:not(:disabled) {
+  background-color: #059669;
+}
+
+.payment-note {
+  text-align: center;
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .payment-content {
+    grid-template-columns: 1fr;
+  }
+}

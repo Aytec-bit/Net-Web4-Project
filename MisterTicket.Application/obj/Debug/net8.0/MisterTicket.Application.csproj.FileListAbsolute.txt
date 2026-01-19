@@ -1,0 +1,16 @@
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\bin\Debug\net8.0\MisterTicket.Application.deps.json
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\bin\Debug\net8.0\MisterTicket.Application.dll
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\bin\Debug\net8.0\MisterTicket.Application.pdb
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\bin\Debug\net8.0\MisterTicket.Domain.dll
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\bin\Debug\net8.0\MisterTicket.Domain.pdb
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\obj\Debug\net8.0\MisterTicket.Application.csproj.AssemblyReference.cache
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\obj\Debug\net8.0\MisterTicket.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\obj\Debug\net8.0\MisterTicket.Application.AssemblyInfoInputs.cache
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\obj\Debug\net8.0\MisterTicket.Application.AssemblyInfo.cs
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\obj\Debug\net8.0\MisterTicket.Application.csproj.CoreCompileInputs.cache
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\obj\Debug\net8.0\MisterTicket.Application.sourcelink.json
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\obj\Debug\net8.0\MisterTi.EECF9C9C.Up2Date
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\obj\Debug\net8.0\MisterTicket.Application.dll
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\obj\Debug\net8.0\refint\MisterTicket.Application.dll
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\obj\Debug\net8.0\MisterTicket.Application.pdb
+C:\Users\ayoub\Documents\GithubRecoverycode\Net-Web4-Project\MisterTicket.Application\obj\Debug\net8.0\ref\MisterTicket.Application.dll
